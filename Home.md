@@ -18,7 +18,7 @@ Add Repository
 
 Name: Scenario
 
-Location: http://agil.inf.ufsc.br/us/site-plugin/
+Location: http://agil.inf.ufsc.br/us/site-plugin/ ou http://localhost:8080/us/site-plugin/ 
 
 Prosseguir com o processo normal de instalação do eclipse;
 
