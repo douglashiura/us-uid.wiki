@@ -1,3 +1,4 @@
+Versão 1.0.8
 
 # Instalação o editor Sc3n410
 * Requisitos: Tomcat 8 e Sistema Operacional Linux.
