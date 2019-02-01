@@ -1,7 +1,7 @@
 Versão 1.0.8
 
 # Instalação o editor Sc3n410
-* Requisitos: Tomcat 8 e Sistema Operacional Linux.
+* Requisitos: Tomcat 8.5 e Sistema Operacional Linux.
 * Baixe o editor [us.war](https://github.com/douglashiura/us_plugin/raw/master/files/us.war)
 * Coloque o arquivo us.war na pasta ../tomcat/webapps/ (diretorio do tomcat)
 * Reinicie o Tomcat
