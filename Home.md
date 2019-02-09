@@ -24,7 +24,8 @@ Prosseguir com o processo normal de instalação do eclipse;
 
 Obs.: é necessário reiniciar o eclipse.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-XFAjRrK5F8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/-XFAjRrK5F8/0.jpg)](http://www.youtube.com/watch?v=-XFAjRrK5F8)
+
 
 # Criar um projeto java e integrar com o repositório de Sc3n4r10
 * Crie um projeto java
