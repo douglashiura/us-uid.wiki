@@ -24,6 +24,7 @@ Prosseguir com o processo normal de instalação do eclipse;
 
 Obs.: é necessário reiniciar o eclipse.
 
+Click na imagem para ver o video:
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/-XFAjRrK5F8/0.jpg)](http://www.youtube.com/watch?v=-XFAjRrK5F8)
 
 
