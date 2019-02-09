@@ -24,6 +24,8 @@ Prosseguir com o processo normal de instalação do eclipse;
 
 Obs.: é necessário reiniciar o eclipse.
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-XFAjRrK5F8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 # Criar um projeto java e integrar com o repositório de Sc3n4r10
 * Crie um projeto java
 * Adicionar a biblioteca de dependência [us.jar](https://github.com/douglashiura/us-uid/tree/master/files/us.jar)
