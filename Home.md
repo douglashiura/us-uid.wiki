@@ -2,7 +2,7 @@ Versão 1.0.8
 
 # Testes de aceitação
 Click na imagem para ver o video:
-[![IMAGE ALT TEXT HERE](https://youtu.be/US3QOIAoZ5w/0.jpg)](http://https://youtu.be/US3QOIAoZ5w)
+[![IMAGE ALT TEXT HERE](https://www.youtube.com/watch?v=US3QOIAoZ5w/0.jpg)](https://www.youtube.com/watch?v=US3QOIAoZ5w)
 
 # Instalação o editor Sc3n410
 * Requisitos: Tomcat 8.5 e Sistema Operacional Linux.
