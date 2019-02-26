@@ -1,5 +1,9 @@
 Versão 1.0.8
 
+# Testes de aceitação
+Click na imagem para ver o video:
+[![IMAGE ALT TEXT HERE](https://youtu.be/US3QOIAoZ5w/0.jpg)](http://https://youtu.be/US3QOIAoZ5w)
+
 # Instalação o editor Sc3n410
 * Requisitos: Tomcat 8.5 e Sistema Operacional Linux.
 * Baixe o editor [us.war](https://github.com/douglashiura/us-uid/tree/master/files/us.war)
